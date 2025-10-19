@@ -1,0 +1,167 @@
+* {
+    border: none;
+    border-radius: 6px;
+    font-family: "JetBrains Mono Nerd Font", monospace;
+    font-weight: bold;
+    font-size: 12px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: rgba(21, 18, 27, 0.95);
+    color: #cdd6f4;
+    border: none;
+}
+
+#modules-left, #modules-center, #modules-right {
+    background: transparent;
+    margin: 1px 0;
+    padding: 0 6px;
+    border-radius: 6px;
+}
+
+/* Лаунчер */
+#custom-launcher {
+    color: #cba6f7;
+    background: transparent;
+    padding: 0 10px;
+    margin: 0 2px;
+    font-size: 14px;
+}
+
+/* Рабочие пространства */
+#workspaces button {
+    padding: 0 5px;
+    color: #585b70;
+    background: transparent;
+    border: none;
+    border-radius: 4px;
+    margin: 0 1px;
+}
+
+#workspaces button.active {
+    color: #89b4fa;
+    background: rgba(137, 180, 250, 0.1);
+}
+
+#workspaces button.urgent {
+    color: #f38ba8;
+    background: rgba(243, 139, 168, 0.1);
+}
+
+#workspaces button:hover {
+    background: rgba(137, 180, 250, 0.05);
+}
+
+/* Основные модули */
+#clock, #cpu, #memory, #disk, #pulseaudio, #backlight, #battery, #network, #custom-power, #tray, #power-profiles {
+    padding: 0 8px;
+    margin: 0 2px;
+    border-radius: 4px;
+    border: none;
+    background: transparent;
+}
+
+/* Часы */
+#clock {
+    color: #f5c2e7;
+}
+
+/* Системные мониторы */
+#cpu {
+    color: #94e2d5;
+}
+
+#cpu.warning {
+    color: #fab387;
+}
+
+#cpu.critical {
+    color: #f38ba8;
+}
+
+#memory {
+    color: #cba6f7;
+}
+
+#memory.warning {
+    color: #fab387;
+}
+
+#memory.critical {
+    color: #f38ba8;
+}
+
+#disk {
+    color: #f9e2af;
+}
+
+/* Аудио */
+#pulseaudio {
+    color: #89b4fa;
+}
+
+#pulseaudio.muted {
+    color: #f38ba8;
+}
+
+/* Яркость */
+#backlight {
+    color: #fab387;
+}
+
+/* Батарея */
+#battery {
+    color: #a6e3a1;
+}
+
+#battery.charging, #battery.plugged {
+    color: #a6e3a1;
+}
+
+#battery.warning:not(.charging) {
+    color: #fab387;
+}
+
+#battery.critical:not(.charging) {
+    color: #f38ba8;
+}
+
+/* Сеть */
+#network {
+    color: #74c7ec;
+}
+
+#network.disconnected {
+    color: #f38ba8;
+}
+
+/* Кнопка питания */
+#custom-power {
+    color: #f38ba8;
+    background: transparent;
+    padding: 0 10px;
+    font-size: 13px;
+}
+
+/* Режимы питания */
+#power-profiles {
+    color: #74c7ec;
+}
+
+/* Трей */
+#tray {
+    color: #b4befe;
+}
+
+/* Инструменты */
+tooltip {
+    background: rgba(30, 30, 46, 0.95);
+    border: 1px solid #89b4fa;
+    border-radius: 6px;
+    color: #cdd6f4;
+}
+
+tooltip label {
+    color: #cdd6f4;
+}
